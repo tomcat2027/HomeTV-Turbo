@@ -2,16 +2,25 @@
 
 适用于 Android 8.0 及以上的电视和电视盒子。用遥控器整理常用应用，让电影海报在桌面上缓缓移动。
 
+## Turbo 和原版 HomeTV 怎么选？
+
+- **HomeTV Turbo** 适合主要用电视打开应用、看海报壁纸的人。安装包内置 234 张海报，首次使用也无需联网下载。后续更新从本页下载 APK 覆盖安装。
+- **[原版 HomeTV](https://github.com/tomcat2027/HomeTV)** 的海报库按需下载。如果你还想用手机扫码安装应用、使用官方扩展或在应用内更新，推荐原版。
+
+原版和 Turbo 可以同时安装，桌面布局和设置各自独立。
+
+## 下载 HomeTV Turbo
+
 | 下载最新版 | 怎么选 | 本版下载次数 |
 | --- | --- | --- |
 | **[通用版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo.apk)** | 推荐先装。系统支持时，可设为默认桌面。 | ![通用版下载次数](https://img.shields.io/github/downloads/tomcat2027/HomeTV-Turbo/latest/HomeTV-Turbo.apk?displayAssetName=false&label=%E4%B8%8B%E8%BD%BD&color=236d53) |
 | **[安装受限版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo-install-restricted.apk)** | 电视拒绝安装第三方桌面时可试用。从应用列表打开，不能设为系统默认桌面。 | ![安装受限版下载次数](https://img.shields.io/github/downloads/tomcat2027/HomeTV-Turbo/latest/HomeTV-Turbo-install-restricted.apk?displayAssetName=false&label=%E4%B8%8B%E8%BD%BD&color=236d53) |
 
-两个版本任选其一，不能同时安装。可用 U 盘将 APK 拷到电视上，用文件管理器打开安装。查看[历史版本和 SHA-256 校验值](https://github.com/tomcat2027/HomeTV-Turbo/releases)。
+Turbo 的通用版和安装受限版共用同一个包名，二选一安装即可。可用 U 盘将 APK 拷到电视上，用文件管理器打开安装。查看[历史版本和 SHA-256 校验值](https://github.com/tomcat2027/HomeTV-Turbo/releases)。
 
 ![HomeTV Turbo 桌面截图，斜向排列的电影海报和底部应用栏](poster-wall.png)
 
-打开右上角 **控制中心 → 颜究所 → 海报动态壁纸** 即可使用。内置 234 张海报，支持离线显示。
+打开右上角 **控制中心 → 颜究所 → 海报动态壁纸** 即可启用海报墙。
 
 ## 使用统计
 
