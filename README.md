@@ -2,10 +2,10 @@
 
 适用于 Android 8.0 及以上的电视和电视盒子。用遥控器整理常用应用，让电影海报在桌面上缓缓移动。
 
-| 下载最新版 | 怎么选 |
-| --- | --- |
-| **[通用版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo.apk)** | 推荐先装。系统支持时，可设为默认桌面。 |
-| **[安装受限版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo-install-restricted.apk)** | 电视拒绝安装第三方桌面时可试用。从应用列表打开，不能设为系统默认桌面。 |
+| 下载最新版 | 怎么选 | 本版下载次数 |
+| --- | --- | --- |
+| **[通用版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo.apk)** | 推荐先装。系统支持时，可设为默认桌面。 | ![通用版下载次数](https://img.shields.io/github/downloads/tomcat2027/HomeTV-Turbo/latest/HomeTV-Turbo.apk?displayAssetName=false&label=%E4%B8%8B%E8%BD%BD&color=236d53) |
+| **[安装受限版 APK](https://github.com/tomcat2027/HomeTV-Turbo/releases/latest/download/HomeTV-Turbo-install-restricted.apk)** | 电视拒绝安装第三方桌面时可试用。从应用列表打开，不能设为系统默认桌面。 | ![安装受限版下载次数](https://img.shields.io/github/downloads/tomcat2027/HomeTV-Turbo/latest/HomeTV-Turbo-install-restricted.apk?displayAssetName=false&label=%E4%B8%8B%E8%BD%BD&color=236d53) |
 
 两个版本任选其一，不能同时安装。可用 U 盘将 APK 拷到电视上，用文件管理器打开安装。查看[历史版本和 SHA-256 校验值](https://github.com/tomcat2027/HomeTV-Turbo/releases)。
 
